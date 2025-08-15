@@ -1,0 +1,69 @@
+# Ajuste as fontes à vontade; você pode adicionar/editar feeds aqui.
+# topic: psicologia | psicoterapia | neurociencia
+sources:
+  - name: BPS Research Digest
+    url: https://www.bps.org.uk/research-digest/feed
+    topic: psicologia
+    lang: en
+
+  - name: APA PsycNews
+    url: https://www.apa.org/news/psycnews.rss
+    topic: psicologia
+    lang: en
+
+  - name: Neuroscience News
+    url: https://neurosciencenews.com/feed/
+    topic: neurociencia
+    lang: en
+
+  - name: Frontiers in Psychology (News)
+    url: https://blog.frontiersin.org/category/frontiers-in-psychology/feed/
+    topic: psicologia
+    lang: en
+
+  - name: SciELO Psicologia (busca RSS geral)
+    url: https://search.scielo.org/?q=psicologia&lang=pt&count=20&output=RSS
+    topic: psicologia
+    lang: pt
+
+  - name: Revista Pesquisa FAPESP - Neuro
+    url: https://revistapesquisa.fapesp.br/ciencia/saude/neurociencias/feed/
+    topic: neurociencia
+    lang: pt
+ # ——— PSICOLOGIA / PSICOTERAPIA (EN) ———
+  - name: PsyPost
+    url: https://www.psypost.org/feed
+    topic: psicologia
+    lang: en
+
+  - name: British Psychological Society - Research Digest
+    url: https://www.bps.org.uk/research-digest/feed
+    topic: psicologia
+    lang: en
+
+  - name: APA - Latest News
+    url: https://www.apa.org/news/psycnews.rss
+    topic: psicologia
+    lang: en
+
+  # ——— NEUROCIÊNCIA (EN) ———
+  - name: Neuroscience News
+    url: https://neurosciencenews.com/feed/
+    topic: neurociencia
+    lang: en
+
+  - name: Psyche.co (Mind / Psychology)
+    url: https://psyche.co/feed
+    topic: psicologia
+    lang: en
+
+  # ——— PT-BR ———
+  - name: Revista Pesquisa FAPESP - Neurociências
+    url: https://revistapesquisa.fapesp.br/ciencia/saude/neurociencias/feed/
+    topic: neurociencia
+    lang: pt
+
+  - name: SciELO (busca geral Psicologia)
+    url: https://search.scielo.org/?q=psicologia&lang=pt&count=20&output=RSS
+    topic: psicologia
+    lang: pt
